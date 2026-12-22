@@ -1,0 +1,5 @@
+homepage: "https://cookieflip.com/"
+documentation: "https://cookieflip.com/developers#google"
+versions:
+  - sha: 9a992ae7a47a1c57cb026bbde1636a02bcf9b26d
+    changeNotes: Initial release with seven consent signals and four template tests.
